@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Granite Hills Baseball
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:Winter-20261209-MontaVista@granitehillsbaseball
+UID:Winter-20261209-MonteVista@granitehillsbaseball
 DTSTAMP:20261101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261209T150000
 DTEND;TZID=America/Los_Angeles:20261209T170000
-SUMMARY:GH Winter Ball vs Monta Vista
+SUMMARY:GH Winter Ball vs Monte Vista
 DESCRIPTION:Winter Ball - Home (Granite Hills)
 END:VEVENT
 BEGIN:VEVENT
