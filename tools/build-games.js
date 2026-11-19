@@ -5,16 +5,17 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'schedule.html'), 'utf8');
 const strip = s => s.replace(/<[^>]*>/g, ' ').replace(/&bull;/g, '•').replace(/&ndash;/g, '-').replace(/&amp;/g, '&').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
-const MONTHS = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6 };
+const MONTHS = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Nov: 11, Dec: 12 };
 const YEAR = 2027;
 
 function toIso(dateText, timeText) {
   const m = dateText.match(/([A-Z][a-z]{2})\w*\s+(\d{1,2})/);
   if (!m || !MONTHS[m[1]]) return null;
-  const d = `${YEAR}-${String(MONTHS[m[1]]).padStart(2, '0')}-${m[2].padStart(2, '0')}`;
+  const y = MONTHS[m[1]] >= 11 ? YEAR - 1 : YEAR; // Nov-Dec winter ball falls before the new year
+  const d = `${y}-${String(MONTHS[m[1]]).padStart(2, '0')}-${m[2].padStart(2, '0')}`;
   const t = (timeText || '').match(/(\d{1,2})(?::(\d{2}))?\s*(AM|PM)/i);
   const range = dateText.match(/-\s*(\d{1,2})\s*$/); // "Mar 22-25": a multi-day event
-  if (range) return { date: d, time: null, end: `${YEAR}-${String(MONTHS[m[1]]).padStart(2, '0')}-${range[1].padStart(2, '0')}` };
+  if (range) return { date: d, time: null, end: `${y}-${String(MONTHS[m[1]]).padStart(2, '0')}-${range[1].padStart(2, '0')}` };
   if (!t) return { date: d, time: null };
   let h = +t[1] % 12; if (/pm/i.test(t[3])) h += 12;
   return { date: d, time: `${String(h).padStart(2, '0')}:${t[2] || '00'}` };
