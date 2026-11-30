@@ -213,3 +213,25 @@
 @media (max-width: 520px) { .pc-head { font-size: 0.72rem; } }
 .section:not(.section-dark) .stat-item p { opacity: 1; }
 @media (max-width: 600px) { .banner-caption { font-size: 0.72rem; } }
+
+/* Jury pass: the top strip keeps one height on phones, so the page no longer jumps when the web fonts arrive */
+@media (max-width: 600px) {
+  .top-bar { box-sizing: border-box; height: 60px; overflow: hidden; align-content: center; }
+}
+/* Phones get a lighter copy of the team photo behind the home page title */
+@media (max-width: 600px) {
+  .hero { background-image: linear-gradient(rgba(4,30,66,0.5), rgba(4,30,66,0.82)), url('../images/cif-team-2025-900.jpg') !important; }
+}
+@media (max-width: 600px) { .top-bar img { display: none; } }
+/* Reduced motion: the score ticker stops in place, starts at the first result, and can be swiped instead of going blank */
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none !important; padding-left: 0; }
+  .score-ticker { overflow-x: auto; }
+}
+/* Skip link: first stop for keyboard users, out of sight until focused */
+.skip-link { position: absolute; left: 12px; top: -80px; z-index: 1000; padding: 10px 16px; border-radius: 6px; background: var(--columbia); color: var(--navy); font-weight: 700; text-decoration: none; }
+.skip-link:focus { top: 12px; }
+/* Phones: the two hero buttons always stack, so the web font arriving can't re-wrap them and push the page down */
+@media (max-width: 600px) {
+  .hero-buttons { flex-direction: column; align-items: center; }
+}

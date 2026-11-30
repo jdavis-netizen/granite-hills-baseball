@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Granite Hills Baseball</title>
+  <meta name="description" content="Granite Hills High School baseball in El Cajon, CA: schedule, scores, roster, stats and news for the Eagles.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/png" href="images/Eagle head   new 2023.png">
   <meta name="theme-color" content="#041E42">
@@ -12,7 +13,9 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Granite Hills Baseball">
   <meta property="og:title" content="Granite Hills Baseball">
+  <meta property="og:description" content="Granite Hills High School baseball in El Cajon, CA: schedule, scores, roster, stats and news for the Eagles.">
   <meta property="og:url" content="https://granitehillsbaseball.netlify.app/">
+  <link rel="canonical" href="https://granitehillsbaseball.netlify.app/">
   <meta property="og:image" content="https://granitehillsbaseball.netlify.app/images/og-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -21,6 +24,7 @@
   <link rel="stylesheet" href="css/scoreboard.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- Top Bar -->
   <div class="top-bar"><img src="images/Eagle flying new 2023.png" alt="Eagles"> Granite Hills High School &mdash; Home of the Eagles Baseball <img src="images/Eagle flying new 2023.png" alt="Eagles"><a class="top-bar-link" href="aau-signup.html">Fall Ball Sign-Up &rarr;</a></div>
@@ -74,6 +78,8 @@
       </button>
     </div>
   </header>
+
+  <main id="main">
 
   <!-- Live Score Ticker -->
   <div class="score-ticker" aria-label="Recent game results">
@@ -133,51 +139,21 @@
   </div>
 
   <!-- Hero -->
-  <section class="hero" style="background: linear-gradient(rgba(4,30,66,0.5), rgba(4,30,66,0.82)), url('images/Cif team 2025.JPG') center/cover no-repeat;">
+  <section class="hero" style="background: linear-gradient(rgba(4,30,66,0.5), rgba(4,30,66,0.82)), url('images/cif-team-2025.jpg') center/cover no-repeat;">
     <div class="hero-content">
-      <a class="hero-notice" href="#new-player-meeting" data-expires="2026-10-16T00:00:00-07:00"><span class="hero-notice-dot" aria-hidden="true"></span><strong>New Player Meeting</strong> Thu, Oct 15 &bull; Lunch &bull; Room 40</a>
       <h2>Eagles Baseball</h2>
       <div class="hero-meta">
         <span class="hero-chip"><strong>2026</strong> 21-7</span>
         <span class="hero-chip"><strong>GHL</strong> Champions</span>
         <span class="hero-chip"><strong>5</strong> Straight League Titles</span>
       </div>
-      <a class="hero-next" href="#next-game" data-hero-next hidden></a>
+      <a class="hero-next" href="#next-game" data-hero-next hidden><span class="hero-next-label">Next Game</span><span class="hero-next-opp">&nbsp;</span><span class="hero-next-when">&nbsp;</span></a>
       <div class="hero-buttons">
         <a href="schedule.html" class="btn btn-primary">Full Schedule</a>
         <a href="roster.html" class="btn btn-outline">Meet the Team</a>
       </div>
     </div>
     <div class="hero-scroll-hint">Scroll</div>
-  </section>
-
-  <!-- New Player Meeting: hides itself after Oct 15, 2026 (data-expires, see main.js) -->
-  <section class="meeting" id="new-player-meeting" data-meeting data-expires="2026-10-16T00:00:00-07:00">
-    <div class="container">
-      <div class="meeting-card reveal">
-        <div class="meeting-when">
-          <span class="meeting-day">Thursday</span>
-          <span class="meeting-date">Oct 15</span>
-          <span class="meeting-where">Lunch &bull; Room 40</span>
-        </div>
-        <div class="meeting-body">
-          <h3 class="meeting-title">New Player Meeting</h3>
-          <p class="meeting-lede">For any student who wants to play baseball at Granite Hills: fall ball, winter workouts, or tryouts in February. The meeting is at lunch in Coach Davis's classroom, Room 40.</p>
-          <ol class="meeting-steps">
-            <li><strong>Sign up on this website before the meeting.</strong> Click the <span class="tab-chip">Sign Up</span> tab at the top of any page. On a phone, open the menu (&#9776;) first.</li>
-            <li>Fill out the Player Sign-Up Form. It takes about two minutes.</li>
-            <li>Come to Room 40 at lunch on Thursday, October 15.</li>
-          </ol>
-          <div class="nav-demo" aria-hidden="true">
-            <span>Stats</span><span>News</span><span>Coaches</span><span>&hellip;</span><span>Quizzes</span><span>Shop</span><span>Contact</span><span class="nav-demo-signup">Sign Up</span><span class="nav-demo-label">&larr; this tab</span>
-          </div>
-          <div class="meeting-actions">
-            <a href="new-player.html" class="btn btn-primary">Sign Up Now &rarr;</a>
-            <a href="#" class="btn btn-outline" data-show-signup>Show Me the Tab</a>
-          </div>
-        </div>
-      </div>
-    </div>
   </section>
 
   <!-- CIF Championship Banners -->
@@ -527,7 +503,7 @@
         <div style="position:absolute; top:-50%; right:-20%; width:300px; height:300px; background:radial-gradient(circle, rgba(105,179,231,0.15), transparent 70%); pointer-events:none;"></div>
         <h3 style="color:#fff; margin:0 0 8px 0; font-size:1.3rem; position:relative;">&#128085; Eagles Baseball Team Store</h3>
         <p style="color:#69B3E7; margin:0 0 15px 0; font-size:0.95rem; position:relative;">Gear up with official Granite Hills Baseball apparel &mdash; a portion of proceeds supports the program!</p>
-        <a href="https://granitehillsbaseball.itemorder.com/shop/home/" target="_blank" class="btn btn-primary" style="position:relative;">Shop Now &rarr;</a>
+        <a href="https://granitehillsbaseball.itemorder.com/shop/home/" target="_blank" rel="noopener" class="btn btn-primary" style="position:relative;">Shop Now &rarr;</a>
       </div>
 
       <!-- NFHS Network Banner -->
@@ -535,7 +511,7 @@
         <div style="position:absolute; top:-50%; left:-20%; width:300px; height:300px; background:radial-gradient(circle, rgba(105,179,231,0.15), transparent 70%); pointer-events:none;"></div>
         <h3 style="color:#fff; margin:0 0 8px 0; font-size:1.3rem; position:relative;">&#128250; Watch Eagles Baseball LIVE</h3>
         <p style="color:#69B3E7; margin:0 0 15px 0; font-size:0.95rem; position:relative;">Most home games are broadcast live on the NFHS Network</p>
-        <a href="https://www.nfhsnetwork.com/schools/granite-hills-high-school-el-cajon-el-cajon-ca/baseball" target="_blank" class="btn btn-primary" style="position:relative;">Watch on NFHS Network &rarr;</a>
+        <a href="https://www.nfhsnetwork.com/schools/granite-hills-high-school-el-cajon-el-cajon-ca/baseball" target="_blank" rel="noopener" class="btn btn-primary" style="position:relative;">Watch on NFHS Network &rarr;</a>
       </div>
     </div>
   </section>
@@ -556,6 +532,8 @@
   </section>
 
   <!-- Footer -->
+  </main>
+
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
@@ -579,7 +557,7 @@
       <div class="footer-social">
         <h4>Follow Us</h4>
         <div class="social-icons">
-          <a href="https://x.com/granitehillsbb" target="_blank" class="social-icon" title="Twitter/X">X</a>
+          <a href="https://x.com/granitehillsbb" target="_blank" rel="noopener" class="social-icon" title="Twitter/X">X</a>
           <a href="#" class="social-icon" title="Instagram">IG</a>
           <a href="#" class="social-icon" title="Facebook">FB</a>
         </div>

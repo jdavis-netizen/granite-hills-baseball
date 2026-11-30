@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Schedule - Granite Hills Baseball</title>
+  <meta name="description" content="Granite Hills baseball schedule: winter ball plus spring varsity, JV and freshman games, with calendar subscribe links.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/png" href="images/Eagle head   new 2023.png">
   <style>
@@ -48,7 +49,9 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Granite Hills Baseball">
   <meta property="og:title" content="Schedule - Granite Hills Baseball">
+  <meta property="og:description" content="Granite Hills baseball schedule: winter ball plus spring varsity, JV and freshman games, with calendar subscribe links.">
   <meta property="og:url" content="https://granitehillsbaseball.netlify.app/schedule">
+  <link rel="canonical" href="https://granitehillsbaseball.netlify.app/schedule">
   <meta property="og:image" content="https://granitehillsbaseball.netlify.app/images/og-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -56,6 +59,7 @@
   <link rel="stylesheet" href="css/upgrades.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <div class="top-bar"><img src="images/Eagle flying new 2023.png" alt="Eagles"> Granite Hills High School &mdash; Home of the Eagles Baseball <img src="images/Eagle flying new 2023.png" alt="Eagles"><a class="top-bar-link" href="aau-signup.html">Fall Ball Sign-Up &rarr;</a></div>
 
@@ -107,6 +111,8 @@
       </button>
     </div>
   </header>
+
+  <main id="main">
 
   <section class="page-banner">
     <h2>2027 Game Schedule</h2>
@@ -495,10 +501,12 @@
       <div style="margin-top:30px; background: linear-gradient(135deg, #041E42, #0A3161); border-radius:12px; padding:30px; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.2);">
         <h3 style="color:#fff; margin:0 0 8px 0; font-size:1.3rem;">&#128250; Watch Eagles Baseball LIVE</h3>
         <p style="color:#69B3E7; margin:0 0 15px 0; font-size:0.95rem;">Most home games are broadcast live on the NFHS Network</p>
-        <a href="https://www.nfhsnetwork.com/schools/granite-hills-high-school-el-cajon-el-cajon-ca/baseball" target="_blank" style="display:inline-block; background:#69B3E7; color:#041E42; padding:12px 30px; border-radius:6px; text-decoration:none; font-weight:700; font-size:1rem; transition: opacity 0.2s;">Watch on NFHS Network &rarr;</a>
+        <a href="https://www.nfhsnetwork.com/schools/granite-hills-high-school-el-cajon-el-cajon-ca/baseball" target="_blank" rel="noopener" style="display:inline-block; background:#69B3E7; color:#041E42; padding:12px 30px; border-radius:6px; text-decoration:none; font-weight:700; font-size:1rem; transition: opacity 0.2s;">Watch on NFHS Network &rarr;</a>
       </div>
     </div>
   </section>
+
+  </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
@@ -523,7 +531,7 @@
       <div class="footer-social">
         <h4>Follow Us</h4>
         <div class="social-icons">
-          <a href="https://x.com/granitehillsbb" target="_blank" class="social-icon" title="Twitter/X">X</a>
+          <a href="https://x.com/granitehillsbb" target="_blank" rel="noopener" class="social-icon" title="Twitter/X">X</a>
           <a href="#" class="social-icon" title="Instagram">IG</a>
           <a href="#" class="social-icon" title="Facebook">FB</a>
         </div>
@@ -543,6 +551,11 @@
       widgetId: "e4ef5adf-9f5e-4b05-9e09-c847807b09ff",
       maxVerticalGamesVisible: 4,
     });
+    // The widget's iframe arrives without a title; screen readers need one to name the frame
+    new MutationObserver(function (list, obs) {
+      var frame = document.querySelector('#gc-schedule-widget-ru77 iframe');
+      if (frame) { if (!frame.title) frame.title = 'GameChanger live schedule'; obs.disconnect(); }
+    }).observe(document.getElementById('gc-schedule-widget-ru77'), { childList: true, subtree: true });
   </script>
   <script>
     function showLevel(level) {

@@ -85,6 +85,8 @@
         '<span class="hero-next-opp">' + escapeHtml(matchup(next)) + "</span>" +
         '<span class="hero-next-when">' + escapeHtml(dateOf(next) + " \u2022 " + timeOf(next) + " \u2022 " + shortSite(next)) + "</span>";
       hero.hidden = false;
+    } else if (hero) {
+      hero.parentNode.removeChild(hero); // no game left on the schedule
     }
     var list = document.querySelector("[data-next-games]");
     if (list && games.length) {
