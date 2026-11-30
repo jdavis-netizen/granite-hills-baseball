@@ -194,3 +194,22 @@
 @media (prefers-reduced-motion: reduce) {
   .pc, .pc-inner, .sc-w, .sc-l, .em-arc, .sc-pennant { transition: none; }
 }
+
+/* --- Readability pass (Nov 2026, from the Impeccable audit): AA contrast and an 11px text floor --- */
+:root { --gray-600: #5a6470; }
+.logo-text span { color: #a9d1f0; font-size: 0.75rem; }
+@media (max-width: 600px) { .logo-text span { font-size: 0.7rem; } }
+.footer-bottom, .footer-bottom p { color: #a9c8e4; }
+.section-dark p[style*="gray-600"] { color: #a9c8e4 !important; }
+.section-dark a[style*="2A72A8"] { color: var(--columbia) !important; }
+.section:not(.section-dark) .stat-item h3 { color: var(--columbia-text); }
+.level-tab:not(.active) { color: var(--columbia-text); border-color: var(--columbia-text); }
+.stats-note a { color: var(--columbia-text); }
+.tracker-stat-label { font-size: 0.75rem; color: #9fcbee; }
+.tracker-season, .tracker-card-footer { font-size: 0.78rem; }
+.tracker-level-juco { background: #1e7e34; }
+.leader-label { font-size: 0.75rem; }
+.still-active { font-size: 0.75rem; }
+@media (max-width: 520px) { .pc-head { font-size: 0.72rem; } }
+.section:not(.section-dark) .stat-item p { opacity: 1; }
+@media (max-width: 600px) { .banner-caption { font-size: 0.72rem; } }
