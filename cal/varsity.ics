@@ -17,8 +17,8 @@ UID:Winter-20261218-Helix@granitehillsbaseball
 DTSTAMP:20261101T000000Z
 DTSTART;TZID=America/Los_Angeles:20261218T140000
 DTEND;TZID=America/Los_Angeles:20261218T160000
-SUMMARY:GH Winter Ball vs Helix
-DESCRIPTION:Winter Ball - Site TBA
+SUMMARY:GH Winter Ball @ Helix
+DESCRIPTION:Winter Ball - Away (Helix)
 END:VEVENT
 BEGIN:VEVENT
 UID:Winter-20270109-LaCostaCanyon@granitehillsbaseball
