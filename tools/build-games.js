@@ -32,6 +32,16 @@ for (const li of wb.match(/<li>[\s\S]*?<\/li>/g) || []) {
   const when = toIso(date, time);
   if (when) games.push({ team: 'Winter', ...when, label: date, opp: opp.replace(/^(vs|@)\s+/, ''), away: /^@/.test(opp), site, event: 'Winter Ball', timeText: time });
 }
+// Freshman winter league list
+const fw = html.indexOf('frosh-list') < 0 ? '' : html.slice(html.indexOf('frosh-list'), html.indexOf('sched-card-foot', html.indexOf('frosh-list')));
+for (const li of fw.match(/<li>[\s\S]*?<\/li>/g) || []) {
+  const date = strip((li.match(/class="sd">([\s\S]*?)<\/span>/) || [])[1] || '');
+  const opp = strip((li.match(/class="so">([\s\S]*?)<\/span>/) || [])[1] || '');
+  const site = strip((li.match(/class="wb-site">([\s\S]*?)<\/span>/) || [])[1] || '');
+  const time = strip((li.match(/class="st">([\s\S]*?)<\/span>/) || [])[1] || '');
+  const when = toIso(date, time);
+  if (when) games.push({ team: 'Freshman', ...when, label: date, opp: opp.replace(/^(vs|@)\s+/, ''), away: /^@/.test(opp), site, event: 'Freshman Winter League', timeText: time });
+}
 // Spring tables, by level
 for (const [id, team] of [['varsity', 'Varsity'], ['jv', 'JV'], ['freshman', 'Freshman']]) {
   const start = html.indexOf(`id="${id}"`);
@@ -82,5 +92,6 @@ function ics(list, name) {
 }
 fs.mkdirSync(path.join(root, 'cal'), { recursive: true });
 fs.writeFileSync(path.join(root, 'cal/varsity.ics'), ics(games.filter(g => g.team === 'Varsity' || g.team === 'Winter'), 'Granite Hills Baseball'));
+fs.writeFileSync(path.join(root, 'cal/freshman.ics'), ics(games.filter(g => g.team === 'Freshman'), 'Granite Hills Freshman Baseball'));
 fs.writeFileSync(path.join(root, 'cal/jv.ics'), ics(games.filter(g => g.team === 'JV'), 'Granite Hills JV Baseball'));
 console.log(games.length, 'games');

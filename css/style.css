@@ -2700,3 +2700,5 @@ html.meeting-live .main-nav a.nav-signup:not(.show-me) { animation: signupPulse 
   .join-inner { grid-template-columns: 1fr; gap: 32px; }
   .join-photo { max-width: 300px; margin: 0 auto; }
 }
+
+.wb-frosh { margin-top: 28px; }
