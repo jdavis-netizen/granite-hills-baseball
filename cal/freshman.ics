@@ -10,7 +10,7 @@ DTSTAMP:20261101T000000Z
 DTSTART;TZID=America/Los_Angeles:20270102T103000
 DTEND;TZID=America/Los_Angeles:20270102T123000
 SUMMARY:GH Freshman vs El Camino
-DESCRIPTION:Freshman Winter League - Home (Granite Hills)
+DESCRIPTION:Freshman Winter League - Home (JV field)
 END:VEVENT
 BEGIN:VEVENT
 UID:Freshman-20270109-BonitaVista@granitehillsbaseball
@@ -18,7 +18,7 @@ DTSTAMP:20261101T000000Z
 DTSTART;TZID=America/Los_Angeles:20270109T103000
 DTEND;TZID=America/Los_Angeles:20270109T123000
 SUMMARY:GH Freshman vs Bonita Vista
-DESCRIPTION:Freshman Winter League - Home (Granite Hills)
+DESCRIPTION:Freshman Winter League - Home (JV field)
 END:VEVENT
 BEGIN:VEVENT
 UID:Freshman-20270116-Olympian@granitehillsbaseball
@@ -26,7 +26,7 @@ DTSTAMP:20261101T000000Z
 DTSTART;TZID=America/Los_Angeles:20270116T103000
 DTEND;TZID=America/Los_Angeles:20270116T123000
 SUMMARY:GH Freshman vs Olympian
-DESCRIPTION:Freshman Winter League - Home (Granite Hills)
+DESCRIPTION:Freshman Winter League - Home (JV field)
 END:VEVENT
 BEGIN:VEVENT
 UID:Freshman-20270123-MissionBay@granitehillsbaseball
@@ -34,7 +34,7 @@ DTSTAMP:20261101T000000Z
 DTSTART;TZID=America/Los_Angeles:20270123T103000
 DTEND;TZID=America/Los_Angeles:20270123T123000
 SUMMARY:GH Freshman vs Mission Bay
-DESCRIPTION:Freshman Winter League - Home (Granite Hills)
+DESCRIPTION:Freshman Winter League - Home (JV field)
 END:VEVENT
 BEGIN:VEVENT
 UID:Freshman-20270130-SteeleCanyon@granitehillsbaseball
@@ -42,7 +42,7 @@ DTSTAMP:20261101T000000Z
 DTSTART;TZID=America/Los_Angeles:20270130T103000
 DTEND;TZID=America/Los_Angeles:20270130T123000
 SUMMARY:GH Freshman vs Steele Canyon
-DESCRIPTION:Freshman Winter League - Home (Granite Hills)
+DESCRIPTION:Freshman Winter League - Home (JV field)
 END:VEVENT
 BEGIN:VEVENT
 UID:Freshman-20270206-Olympian@granitehillsbaseball
@@ -50,6 +50,6 @@ DTSTAMP:20261101T000000Z
 DTSTART;TZID=America/Los_Angeles:20270206T103000
 DTEND;TZID=America/Los_Angeles:20270206T123000
 SUMMARY:GH Freshman vs Olympian
-DESCRIPTION:Freshman Winter League - Home (Granite Hills)
+DESCRIPTION:Freshman Winter League - Home (JV field)
 END:VEVENT
 END:VCALENDAR
