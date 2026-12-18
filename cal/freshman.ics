@@ -9,8 +9,8 @@ UID:Freshman-20270102-ElCamino@granitehillsbaseball
 DTSTAMP:20261101T000000Z
 DTSTART;TZID=America/Los_Angeles:20270102T103000
 DTEND;TZID=America/Los_Angeles:20270102T123000
-SUMMARY:GH Freshman @ El Camino
-DESCRIPTION:Freshman Winter League - Away (El Camino)
+SUMMARY:GH Freshman vs El Camino
+DESCRIPTION:Freshman Winter League - Home (Granite Hills)
 END:VEVENT
 BEGIN:VEVENT
 UID:Freshman-20270109-BonitaVista@granitehillsbaseball
