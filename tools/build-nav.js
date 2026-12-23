@@ -23,7 +23,7 @@ const MENU = [
     { label: 'Player Tracker', href: 'tracker.html' },
     { label: 'Gallery', href: 'gallery.html' },
   ] },
-  { label: 'Shop', href: 'https://granitehillsbaseball.itemorder.com/shop/home/', external: true },
+  { label: 'Shop', href: 'https://als.chipply.com/EaglesBaseball/?action=viewall', external: true },
   { label: 'Contact', href: 'contact.html' },
   { label: 'Sign Up', href: 'new-player.html', signup: true },
 ];
