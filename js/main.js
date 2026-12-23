@@ -179,3 +179,9 @@ function handleContact(e) {
     });
   });
 })();
+
+// Keep the footer copyright year current.
+(function () {
+  var p = document.querySelector('.footer-bottom p');
+  if (p) p.textContent = p.textContent.replace(/\b20\d\d\b/, String(Math.max(2026, new Date().getFullYear())));
+})();

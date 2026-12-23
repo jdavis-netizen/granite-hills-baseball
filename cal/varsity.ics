@@ -123,11 +123,34 @@ SUMMARY:GH Varsity @ Patrick Henry
 DESCRIPTION:GMC Tournament - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:Varsity-20270322-LionsTournamentopponentsTBA@granitehillsbaseball
+UID:Varsity-20270322-ElkGrove@granitehillsbaseball
 DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270326
-SUMMARY:GH Varsity vs Lions Tournament opponents TBA
+DTSTART;TZID=America/Los_Angeles:20270322T160000
+DTEND;TZID=America/Los_Angeles:20270322T180000
+SUMMARY:GH Varsity vs Elk Grove
+DESCRIPTION:Lions Tournament - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:Varsity-20270323-SunsetPortlandOR@granitehillsbaseball
+DTSTAMP:20261101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270323T130000
+DTEND;TZID=America/Los_Angeles:20270323T150000
+SUMMARY:GH Varsity vs Sunset (Portland\, OR)
+DESCRIPTION:Lions Tournament - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:Varsity-20270324-RanchoBernardo@granitehillsbaseball
+DTSTAMP:20261101T000000Z
+DTSTART;TZID=America/Los_Angeles:20270324T160000
+DTEND;TZID=America/Los_Angeles:20270324T180000
+SUMMARY:GH Varsity vs Rancho Bernardo
+DESCRIPTION:Lions Tournament - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:Varsity-20270325-OpponentTBA@granitehillsbaseball
+DTSTAMP:20261101T000000Z
+DTSTART;VALUE=DATE:20270325
+SUMMARY:GH Varsity vs Opponent TBA
 DESCRIPTION:Lions Tournament - TBA - Time to be announced
 END:VEVENT
 BEGIN:VEVENT
