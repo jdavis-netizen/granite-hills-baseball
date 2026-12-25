@@ -192,15 +192,6 @@
       <!-- ===================== VARSITY ===================== -->
       <div id="varsity" class="schedule-level active">
 
-        <!-- GameChanger Live Schedule Widget -->
-        <div class="section-header">
-          <h2>Live Schedule</h2>
-          <div class="accent-line"></div>
-        </div>
-        <div style="margin-bottom:40px;">
-          <div id="gc-schedule-widget-ru77"></div>
-        </div>
-
         <div class="section-header">
           <h2>Non-League / Tournaments</h2>
           <div class="accent-line"></div>
@@ -431,6 +422,16 @@
         </div>
         <p class="sched-note">League byes: Fri, Apr 23 &bull; Tue, Apr 27 &bull; Mon, May 3. Weekday league and GMC games start at 4:00 PM. Spring break is March 22 &ndash; April 2.</p>
         <p class="sched-note">10 non-league games plus the Lions Tournament, 12 league games. Last regular-season date is May 7; CIF San Diego playoffs run May 8&ndash;22.</p>
+
+        <!-- GameChanger widget. It shows the 2026 season until it gets the 2027 team's widget ID
+             (bottom of this page); then change this heading and move it back to the top. -->
+        <div class="section-header" style="margin-top:50px;">
+          <h2>2026 Results on GameChanger</h2>
+          <div class="accent-line"></div>
+        </div>
+        <div style="margin-bottom:40px;">
+          <div id="gc-schedule-widget-ru77"></div>
+        </div>
       </div>
 
       <!-- ===================== JV ===================== -->
@@ -696,7 +697,7 @@
     // The widget's iframe arrives without a title; screen readers need one to name the frame
     new MutationObserver(function (list, obs) {
       var frame = document.querySelector('#gc-schedule-widget-ru77 iframe');
-      if (frame) { if (!frame.title) frame.title = 'GameChanger live schedule'; obs.disconnect(); }
+      if (frame) { if (!frame.title) frame.title = 'GameChanger 2026 results'; obs.disconnect(); }
     }).observe(document.getElementById('gc-schedule-widget-ru77'), { childList: true, subtree: true });
   </script>
   <script>

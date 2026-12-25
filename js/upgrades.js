@@ -119,7 +119,8 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     var io = new IntersectionObserver(function (es) {
       if (es[0].isIntersecting) { box.classList.remove('sc-wait'); io.disconnect(); }
     }, { threshold: 0.25 });
-    io.observe(box);
+    // Watch the frame, not the chart: on phones the chart starts swiped almost out of its own box
+    io.observe(scroller);
   }
 })();
 
