@@ -32,15 +32,18 @@ for (const li of wb.match(/<li>[\s\S]*?<\/li>/g) || []) {
   const when = toIso(date, time);
   if (when) games.push({ team: 'Winter', ...when, label: date, opp: opp.replace(/^(vs|@)\s+/, ''), away: /^@/.test(opp), site, event: 'Winter Ball', timeText: time });
 }
-// Freshman winter league list
-const fw = html.indexOf('frosh-list') < 0 ? '' : html.slice(html.indexOf('frosh-list'), html.indexOf('sched-card-foot', html.indexOf('frosh-list')));
+// JV winter ball and freshman winter league lists
+for (const [cls, team, event] of [['jvw-list', 'JV', 'JV Winter Ball'], ['frosh-list', 'Freshman', 'Freshman Winter League']]) {
+const at = html.indexOf(cls);
+const fw = at < 0 ? '' : html.slice(at, html.indexOf('</ul>', at));
 for (const li of fw.match(/<li>[\s\S]*?<\/li>/g) || []) {
   const date = strip((li.match(/class="sd">([\s\S]*?)<\/span>/) || [])[1] || '');
   const opp = strip((li.match(/class="so">([\s\S]*?)<\/span>/) || [])[1] || '');
   const site = strip((li.match(/class="wb-site">([\s\S]*?)<\/span>/) || [])[1] || '');
   const time = strip((li.match(/class="st">([\s\S]*?)<\/span>/) || [])[1] || '');
   const when = toIso(date, time);
-  if (when) games.push({ team: 'Freshman', ...when, label: date, opp: opp.replace(/^(vs|@)\s+/, ''), away: /^@/.test(opp), site, event: 'Freshman Winter League', timeText: time });
+  if (when) games.push({ team, ...when, label: date, opp: opp.replace(/^(vs|@)\s+/, ''), away: /^@/.test(opp), site, event, timeText: time });
+}
 }
 // Spring tables, by level
 for (const [id, team] of [['varsity', 'Varsity'], ['jv', 'JV'], ['freshman', 'Freshman']]) {

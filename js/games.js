@@ -5,6 +5,7 @@ window.GH_GAMES = [{"team":"Winter","date":"2026-12-09","time":"15:00","label":"
 {"team":"Winter","date":"2027-01-09","time":"10:30","label":"Sat Jan 9","opp":"La Costa Canyon","away":false,"site":"Home (varsity field)","event":"Winter Ball","timeText":"10:30 AM"},
 {"team":"Freshman","date":"2027-01-09","time":"10:30","label":"Sat Jan 9","opp":"Bonita Vista","away":false,"site":"Home (JV field)","event":"Freshman Winter League","timeText":"10:30 AM"},
 {"team":"Freshman","date":"2027-01-16","time":"10:30","label":"Sat Jan 16","opp":"Olympian","away":false,"site":"Home (JV field)","event":"Freshman Winter League","timeText":"10:30 AM"},
+{"team":"JV","date":"2027-01-16","time":"13:30","label":"Sat Jan 16","opp":"Eastlake","away":false,"site":"Home (Granite Hills)","event":"JV Winter Ball","timeText":"1:30 PM"},
 {"team":"Winter","date":"2027-01-17","time":"16:30","label":"Sun Jan 17","opp":"Servite","away":false,"site":"MLK Tournament • SDSU","event":"Winter Ball","timeText":"4:30 PM"},
 {"team":"Winter","date":"2027-01-18","time":"08:00","label":"Mon Jan 18","opp":"Newport Harbor","away":false,"site":"MLK Tournament • SDSU","event":"Winter Ball","timeText":"8:00 AM"},
 {"team":"Winter","date":"2027-01-23","time":null,"label":"Sat Jan 23","opp":"Loyola","away":false,"site":"Home (Granite Hills)","event":"Winter Ball","timeText":"TBA"},
