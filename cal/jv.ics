@@ -10,7 +10,7 @@ DTSTAMP:20261101T000000Z
 DTSTART;TZID=America/Los_Angeles:20270116T133000
 DTEND;TZID=America/Los_Angeles:20270116T153000
 SUMMARY:GH JV vs Eastlake
-DESCRIPTION:JV Winter Ball - Home (Granite Hills)
+DESCRIPTION:JV Winter Ball - Home (JV field)
 END:VEVENT
 BEGIN:VEVENT
 UID:JV-20270302-DelNorte@granitehillsbaseball
